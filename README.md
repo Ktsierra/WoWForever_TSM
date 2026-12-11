@@ -8,6 +8,12 @@ If you have issues while importing, do a "/reload" or "/script ReloadUI();". Che
 If you need a quick video (No sound) of how to import / setup the TSM from scratch, [click here](https://youtu.be/-iwthyf1_o0).
 
 # Changes to the Setup
+
+> 11/12/2026
+> - Added 80 or so missing dropped xmog weapons & gear
+> - Added 1 missing pattern
+> - Added 5 or so missing vendor xmog items
+
 > 21/11/2026
 > - Added 1 missing item from consumes group
 > - Added 1 missing item from patterns group
