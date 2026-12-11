@@ -14,6 +14,7 @@ If you need a quick video (No sound) of how to import / setup the TSM from scrat
 > - Added 1 missing pattern
 > - Added 5 or so missing vendor xmog items
 > - Added 4 new flasks and like 3 missing food items
+> - Adding hex pendant to material group which was missing
 
 > 21/11/2026
 > - Added 1 missing item from consumes group
